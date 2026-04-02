@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+.navlink {
+  cursor: pointer;
+  transition: 0.3s ease;
+  @apply text-sm sm:text-base md:text-lg;
+}
+
+.navlink:hover {
+  color: #EC2D9E;
+  text-decoration: underline;
+}
