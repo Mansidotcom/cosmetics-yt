@@ -10,14 +10,16 @@ export default function LayoutClient({ children }: any) {
   const [showCart, setShowCart] = useState(false);
 
   return (
-    <>
+    <div className="flex flex-col min-h-screen">
       <Navbar setShowCart={setShowCart} />
 
       {showCart && <Cart setShowCart={setShowCart} />}
 
-      {children}
+      <main className="flex-grow">
+        {children}
+      </main>
 
       <Footer />
-    </>
+    </div>
   );
 }

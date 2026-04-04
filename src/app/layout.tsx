@@ -2,8 +2,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/src/components/Navbar";
-import Footer from "../components/Footer";
 import ReduxProvider from "../redux/provider";
 import LayoutClient from "../components/LayoutClient";
 
@@ -31,16 +29,13 @@ export default function RootLayout({
 
   return (
     <html lang="en">
-      <body
-        >
+      <body className="flex flex-col min-h-screen">
           <ReduxProvider>
-        <LayoutClient/>
-         
-        
-        {children}
+        <LayoutClient>
+          {children}
+        </LayoutClient>
       
           </ReduxProvider>
-       
          
     
         

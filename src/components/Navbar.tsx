@@ -6,7 +6,7 @@ import { AiOutlineSearch, AiOutlineShoppingCart } from "react-icons/ai";
 import { RxHamburgerMenu, RxCross1 } from "react-icons/rx";
 import { useAppSelector } from "../redux/hooks";
 
-const Navbar = ({setShowCart}: any) => {
+const Navbar = ({ setShowCart }: any) => {
   const cartCount = useAppSelector((state) => state.cartReducer.length);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -27,11 +27,27 @@ const Navbar = ({setShowCart}: any) => {
           </div>
 
           <ul className="hidden md:flex items-center gap-6 lg:gap-10 list-none font-medium text-sm lg:text-base">
-            <li className="navlink hover:text-pink-500 transition-colors">Home</li>
-            <li className="navlink hover:text-pink-500 transition-colors">Shop</li>
-            <li className="navlink hover:text-pink-500 transition-colors">Blog</li>
-            <li className="navlink hover:text-pink-500 transition-colors">Pages</li>
-            <li className="navlink hover:text-pink-500 transition-colors">Contact</li>
+
+            <li className="navlink hover:text-pink-500 transition-colors">
+              <Link href="/">Home</Link>
+            </li>
+
+            <li className="navlink hover:text-pink-500 transition-colors">
+              <Link href="/shop">Shop</Link>
+            </li>
+
+            <li className="navlink hover:text-pink-500 transition-colors">
+              <Link href="/blog">Blog</Link>
+            </li>
+
+            <li className="navlink hover:text-pink-500 transition-colors">
+              <Link href="/pages">Pages</Link>
+            </li>
+
+            <li className="navlink hover:text-pink-500 transition-colors">
+              <Link href="/contact">Contact</Link>
+            </li>
+
           </ul>
 
           <div className="flex items-center gap-3 sm:gap-4">

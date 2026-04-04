@@ -4,6 +4,7 @@ import Feature from "../components/Feature";
 import NewArrival from "../components/NewArrival";
 import Category from "../components/Category";
 import BolgSection from "../components/BolgSection"; 
+import Footer from "../components/Footer";
 
 export default function Home() {
   return (
